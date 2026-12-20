@@ -7,16 +7,16 @@ MIN_SCORE = 0.15
 
 
 def build_prompt(query, chunks, history=None):
-    """Build a structured prompt with policy evidence and answer constraints."""
+    """Build a prompt with policy evidence before conversation history."""
     context_parts = []
-
-    if history:
-        for item in history:
-            context_parts.append(f"[MEMORY]\n{item}")
 
     for chunk in chunks:
         source = chunk.get("policy_id") or "MEMORY"
         context_parts.append(f"[{source}]\n{chunk['text']}")
+
+    if history:
+        for item in history:
+            context_parts.append(f"[MEMORY]\n{item}")
 
     context = "\n\n".join(context_parts) if context_parts else "No evidence available."
 
@@ -33,27 +33,13 @@ Constraint:
 - If the context does not contain the answer, state that no policy was found.
 - Keep the answer under 80 words.
 
-Format:
-Answer: <concise answer>
-Source: [Pxx]
-
-Example 1:
-Question: My UPI refund was approved. How long will it take?
-Context: [P02] UPI refunds take 2-3 business days after approval.
-Answer: An approved UPI refund takes 2-3 business days. [P02]
-
-Example 2:
-Question: What is the capital of Australia?
-Context: No relevant policy evidence.
-Answer: No policy found for this question.
-
 User question:
 {query}
 """
 
 
 def mock_llm(prompt):
-    """Extract a deterministic answer from the first policy context."""
+    """Extract a deterministic answer from the first context block."""
     context_match = re.search(
         r"Context:\s*\n(.*?)\n\nConstraint:",
         prompt,
@@ -77,7 +63,6 @@ def mock_llm(prompt):
     policy_id = policy_match.group(1)
     evidence = policy_match.group(2)
 
-    # Remove Markdown headings and empty lines.
     lines = [
         line.strip()
         for line in evidence.splitlines()
@@ -85,17 +70,12 @@ def mock_llm(prompt):
     ]
 
     evidence = " ".join(lines)
-
-    if not evidence:
-        return "No policy found for this question."
-
     sentences = re.split(r"(?<=[.!?])\s+", evidence)
-    answer_text = sentences[0].strip()
 
-    if not answer_text:
+    if not sentences or not sentences[0].strip():
         return "No policy found for this question."
 
-    return f"{answer_text} [{policy_id}]"
+    return f"{sentences[0].strip()} [{policy_id}]"
 
 
 def answer(query, min_score=None):
@@ -118,10 +98,9 @@ def answer(query, min_score=None):
 
     selected = results[:1]
     prompt = build_prompt(query, selected)
-    response = mock_llm(prompt)
 
     return {
-        "answer": response,
+        "answer": mock_llm(prompt),
         "top_score": results[0]["score"],
         "source": results[0].get("policy_id"),
         "retrieved": results
