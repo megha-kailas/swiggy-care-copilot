@@ -1,12 +1,11 @@
-# Core API and data dependencies
-fastapi
-uvicorn
-pydantic
-pandas
-numpy
-scikit-learn
-xgboost
-joblib
-nltk
-sentence-transformers
-torch
+fastapi==0.168.1
+uvicorn==0.58.0
+pydantic==2.14.4
+pandas==2.2.3
+numpy==2.4.6
+scikit-learn==1.6.1
+xgboost==3.4.1
+joblib==1.6.0
+nltk==3.10.4
+sentence-transformers==5.7.0
+torch==2.14.1
