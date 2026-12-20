@@ -1,0 +1,12 @@
+# Core API and data dependencies
+fastapi
+uvicorn
+pydantic
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+nltk
+sentence-transformers
+torch
