@@ -1,0 +1,181 @@
+ticket_text,true_category,tfidf_prediction,mlp_prediction,chosen_prediction
+"CANNOT LOG IN, THE OTP NEVER ARRIVES ON MY PHONE, ALSO PLEASE SHARE THE REFUND REFERENCE, KINDLY RESOLVE order #ORD000263",app_or_account,app_or_account,app_or_account,app_or_account
+"delivery time showed 30 minutes but it has already been much longer, need a quick solution",late_delivery,late_delivery,late_delivery,late_delivery
+"card was charged and the app says payment pending, also refund shows processed but I have not received it in my bank order #ORD003576",payment_failure,payment_failure,payment_failure,payment_failure
+"please share the refund reference, amount not received, also delivery time showed 30 minutes but it has already been much longer",refund_status,refund_status,refund_status,refund_status
+"the promo code field does not load and the screen goes blank, please help",app_or_account,app_or_account,app_or_account,app_or_account
+the raita was spilled everywhere and the packing was leaking,food_quality,food_quality,food_quality,food_quality
+"I have been waiting since 83 minutes beyond the promised time, thanks",late_delivery,late_delivery,late_delivery,late_delivery
+"incomplete order delivered, the paneer tikka is absent",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"food quality was terrible, soggy and undercooked",food_quality,food_quality,food_quality,food_quality
+"money got debited from my account but the order was not confirmed, please help @support #worstservice",payment_failure,payment_failure,payment_failure,payment_failure
+"the biryani smelled bad and the rice was not fresh, kindly resolve",food_quality,food_quality,food_quality,food_quality
+portion size was tiny and the taste was awful,food_quality,food_quality,food_quality,food_quality
+payment failed twice and the amount was still deducted,payment_failure,payment_failure,payment_failure,payment_failure
+I want to change my registered mobile number!!!,app_or_account,app_or_account,app_or_account,app_or_account
+"the veg biryani was spilled everywhere and the packing was leaking, need a quick solution",food_quality,food_quality,food_quality,food_quality
+Portion size was tiny and the taste was awful!!!,food_quality,food_quality,food_quality,food_quality
+"my veg biryani was not in the package at all, this is urgent",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"I have been waiting since 80 minutes beyond the promised time, need a quick solution",late_delivery,late_delivery,late_delivery,late_delivery
+"food quality was terrible, soggy and undercooked, also unable to update my delivery address in the application, kindly resolve",food_quality,food_quality,food_quality,food_quality
+"got paneer instead of chicken, wrong item delivered, also please share the refund reference, kindly resolve order #ORD002404",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"found a hair in my veg biryani, this is unhygienic, this is urgent",food_quality,food_quality,food_quality,food_quality
+"one item is missing from my bag, I ordered cold coffee but it was not there, kindly resolve",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"money got debited from my account but the order was not confirmed, also delivery time showed 30 minutes but it has already been much longer",payment_failure,payment_failure,payment_failure,payment_failure
+"PAID 759 RUPEES ONLINE AND NO ORDER WAS PLACED, ALSO WAITING FOR MY MONEY BACK FROM A CANCELLED ORDER",payment_failure,payment_failure,payment_failure,payment_failure
+"I have been waiting since 68 minutes beyond the promised time, also unable to update my delivery address in the application",late_delivery,late_delivery,late_delivery,late_delivery
+"cancelled my order last week and the money has not returned, very disappointed",refund_status,refund_status,refund_status,refund_status
+"Card was charged and the app says payment pending, also got paneer instead of chicken!!!",payment_failure,payment_failure,payment_failure,payment_failure
+"my order is very late, it was supposed to arrive 71 minutes ago, also the wallet payment did not go through yet money is gone, thanks",late_delivery,late_delivery,late_delivery,late_delivery
+"you sent the wrong dish, I asked for gulab jamun and received something else, also I want to change my registered mobile number",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"my order is very late, it was supposed to arrive 64 minutes ago order #ORD000387",late_delivery,late_delivery,late_delivery,late_delivery
+the delivery partner is taking forever and the tracker is stuck,late_delivery,late_delivery,late_delivery,late_delivery
+"refund shows processed but I have not received it in my bank, this is urgent order #ORD000295",refund_status,refund_status,refund_status,refund_status
+"refund still not credited, please check the status",refund_status,refund_status,refund_status,refund_status
+"CARD WAS CHARGED AND THE APP SAYS PAYMENT PENDING, THIS IS URGENT",payment_failure,payment_failure,payment_failure,payment_failure
+"why is my dinner so delayed, the eta keeps increasing, this is urgent",late_delivery,late_delivery,late_delivery,late_delivery
+"portion size was tiny and the taste was awful, very disappointed",food_quality,food_quality,food_quality,food_quality
+"why is my dinner so delayed, the eta keeps increasing, also kyc verification is stuck and I cannot continue",late_delivery,late_delivery,late_delivery,late_delivery
+"found a hair in my paneer tikka, this is unhygienic",food_quality,food_quality,food_quality,food_quality
+food still has not reached me after waiting so long,late_delivery,late_delivery,late_delivery,late_delivery
+"My order is very late, it was supposed to arrive 54 minutes ago, also where is my refund!!! https://help.example.com/t/4665",late_delivery,late_delivery,late_delivery,late_delivery
+"got paneer instead of chicken, wrong item delivered, also unable to update my delivery address in the application order #ORD003410",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+my masala dosa was not in the package at all,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"got paneer instead of chicken, wrong item delivered, also food quality was terrible, this is urgent",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"Cancelled my order last week and the money has not returned, also they packed the wrong item and forgot the extra side, this is urgent!!!",refund_status,refund_status,refund_status,refund_status
+"the veg biryani was spilled everywhere and the packing was leaking, need a quick solution",food_quality,food_quality,food_quality,food_quality
+"the promo code field does not load and the screen goes blank, please help @support #worstservice",app_or_account,app_or_account,app_or_account,app_or_account
+The app crashes every time i open the cart!!!,app_or_account,app_or_account,app_or_account,app_or_account
+"rider keeps circling and my order has not arrived yet, kindly resolve",late_delivery,late_delivery,late_delivery,late_delivery
+"Payment failed twice and the amount was still deducted, need a quick solution!!!",payment_failure,payment_failure,payment_failure,payment_failure
+"the biryani smelled bad and the rice was not fresh, also my item was not in the package at all, need a quick solution",food_quality,food_quality,food_quality,food_quality
+the delivery partner is taking forever and the tracker is stuck,late_delivery,late_delivery,late_delivery,late_delivery
+Portion size was tiny and the taste was awful!!!,food_quality,food_quality,food_quality,food_quality
+"received a different order, half of the items are not mine, this is urgent",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"why is my dinner so delayed, the eta keeps increasing, very disappointed order #ORD001418",late_delivery,late_delivery,late_delivery,late_delivery
+portion size was tiny and the taste was awful,food_quality,food_quality,food_quality,food_quality
+Kyc verification is stuck and i cannot continue!!!,app_or_account,app_or_account,app_or_account,app_or_account
+cancelled my order last week and the money has not returned,refund_status,refund_status,refund_status,refund_status
+"They packed the wrong item and forgot the extra side, this is urgent!!! @support #worstservice",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"the app crashes every time I open the cart, thanks @support #worstservice",app_or_account,app_or_account,app_or_account,app_or_account
+refund shows processed but I have not received it in my bank https://help.example.com/t/3193,refund_status,refund_status,refund_status,refund_status
+"THE MASALA DOSA WAS SPILLED EVERYWHERE AND THE PACKING WAS LEAKING, VERY DISAPPOINTED",food_quality,food_quality,food_quality,food_quality
+"my account got locked after a password reset attempt, thanks @support #worstservice",app_or_account,app_or_account,app_or_account,app_or_account
+"incomplete order delivered, the cold coffee is absent, need a quick solution",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"incomplete order delivered, the cold coffee is absent",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"upi transaction stuck, the order shows unpaid but my bank charged me, also my order is very late",payment_failure,payment_failure,payment_failure,payment_failure
+"TRANSACTION DECLINED ERROR BUT BALANCE REDUCED, NEED A QUICK SOLUTION",payment_failure,payment_failure,payment_failure,payment_failure
+"MONEY GOT DEBITED FROM MY ACCOUNT BUT THE ORDER WAS NOT CONFIRMED, ALSO FOOD QUALITY WAS TERRIBLE, KINDLY RESOLVE",payment_failure,payment_failure,payment_failure,payment_failure
+the food was cold and tasted stale when it arrived,food_quality,food_quality,food_quality,food_quality
+delivery time showed 30 minutes but it has already been much longer,late_delivery,late_delivery,late_delivery,late_delivery
+"money got debited from my account but the order was not confirmed, also unable to update my delivery address in the application, this is urgent order #ORD000151",payment_failure,payment_failure,payment_failure,payment_failure
+the food was cold and tasted stale when it arrived https://help.example.com/t/6383,food_quality,food_quality,food_quality,food_quality
+"the masala dosa I paid for is missing in the delivery, also I was promised a refund but nothing has come back to my account",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"the biryani smelled bad and the rice was not fresh, need a quick solution",food_quality,food_quality,food_quality,food_quality
+"my fried rice was not in the package at all, this is urgent",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"where is my refund, it has been 5 days since the cancellation, kindly resolve",refund_status,refund_status,refund_status,refund_status
+paid 342 rupees online and no order was placed,payment_failure,payment_failure,payment_failure,payment_failure
+The delivery partner is taking forever and the tracker is stuck!!!,late_delivery,late_delivery,late_delivery,late_delivery
+"How many more days will the refund take to reflect, also received a different order, thanks!!! order #ORD002970",refund_status,refund_status,refund_status,refund_status
+"got paneer instead of chicken, wrong item delivered",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"delivery time showed 30 minutes but it has already been much longer, please help",late_delivery,late_delivery,late_delivery,late_delivery
+"Please share the refund reference, amount not received, thanks!!!",refund_status,refund_status,refund_status,refund_status
+"WHY IS MY DINNER SO DELAYED, THE ETA KEEPS INCREASING, NEED A QUICK SOLUTION",late_delivery,late_delivery,late_delivery,late_delivery
+"double payment taken for a single order, this is urgent",payment_failure,payment_failure,payment_failure,payment_failure
+kyc verification is stuck and I cannot continue https://help.example.com/t/3494,app_or_account,app_or_account,app_or_account,app_or_account
+"refund shows processed but I have not received it in my bank, also transaction declined error but balance reduced, thanks",refund_status,refund_status,refund_status,refund_status
+I want to change my registered mobile number,app_or_account,app_or_account,app_or_account,app_or_account
+rider keeps circling and my order has not arrived yet,late_delivery,late_delivery,late_delivery,late_delivery
+"the delivery partner is taking forever and the tracker is stuck, also the item I paid for is missing in the delivery",late_delivery,late_delivery,late_delivery,late_delivery
+card was charged and the app says payment pending,payment_failure,payment_failure,payment_failure,payment_failure
+"the fried rice was burnt and inedible, please help",food_quality,food_quality,food_quality,food_quality
+"QUALITY IS BAD, VEGETABLES WERE ROTTEN IN THE CURRY, NEED A QUICK SOLUTION",food_quality,food_quality,food_quality,food_quality
+the app keeps freezing on the payment page,app_or_account,app_or_account,app_or_account,app_or_account
+"received a different order, half of the items are not mine, thanks",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"received a different order, half of the items are not mine",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+Double payment taken for a single order!!!,payment_failure,payment_failure,payment_failure,payment_failure
+"order delayed by almost an hour, nobody is updating me, very disappointed @support #worstservice",late_delivery,late_delivery,late_delivery,late_delivery
+paid 180 rupees online and no order was placed,payment_failure,payment_failure,payment_failure,payment_failure
+how many more days will the refund take to reflect,refund_status,refund_status,refund_status,refund_status
+"refund shows processed but I have not received it in my bank, kindly resolve @support #worstservice",refund_status,refund_status,refund_status,refund_status
+"card was charged and the app says payment pending, thanks",payment_failure,payment_failure,payment_failure,payment_failure
+"Cannot log in, the otp never arrives on my phone!!!",app_or_account,app_or_account,app_or_account,app_or_account
+"DOUBLE PAYMENT TAKEN FOR A SINGLE ORDER, NEED A QUICK SOLUTION",payment_failure,payment_failure,payment_failure,payment_failure
+"cancelled my order last week and the money has not returned, also the app crashes every time I open the cart, thanks order #ORD000755 @support #worstservice",refund_status,refund_status,app_or_account,refund_status
+I was promised a refund but nothing has come back to my account!!!,refund_status,refund_status,refund_status,refund_status
+"my veg biryani was not in the package at all, this is urgent",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"the fried rice was burnt and inedible, need a quick solution",food_quality,food_quality,food_quality,food_quality
+cancelled my order last week and the money has not returned,refund_status,refund_status,refund_status,refund_status
+"card was charged and the app says payment pending, need a quick solution",payment_failure,payment_failure,payment_failure,payment_failure
+"The app crashes every time i open the cart, very disappointed!!!",app_or_account,app_or_account,app_or_account,app_or_account
+"my order is very late, it was supposed to arrive 67 minutes ago",late_delivery,late_delivery,late_delivery,late_delivery
+"MY COLD COFFEE WAS NOT IN THE PACKAGE AT ALL, ALSO THE DELIVERY PARTNER IS TAKING FOREVER AND THE TRACKER IS STUCK order #ORD000288 @support #worstservice",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"one item is missing from my bag, I ordered raita but it was not there, thanks order #ORD003204",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"cancelled my order last week and the money has not returned, need a quick solution",refund_status,refund_status,refund_status,refund_status
+the cold coffee I paid for is missing in the delivery,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"The promo code field does not load and the screen goes blank, need a quick solution!!!",app_or_account,app_or_account,app_or_account,app_or_account
+portion size was tiny and the taste was awful https://help.example.com/t/3399,food_quality,food_quality,food_quality,food_quality
+double payment taken for a single order,payment_failure,payment_failure,payment_failure,payment_failure
+"unable to update my delivery address in the application, thanks",app_or_account,app_or_account,app_or_account,app_or_account
+"I have been waiting since 43 minutes beyond the promised time, need a quick solution order #ORD000904",late_delivery,late_delivery,late_delivery,late_delivery
+"The food was cold and tasted stale when it arrived, also i was promised a refund but nothing has come back to my account, this is urgent!!!",food_quality,food_quality,refund_status,food_quality
+"FOUND A HAIR IN MY BUTTER NAAN, THIS IS UNHYGIENIC, ALSO THE APP CRASHES EVERY TIME I OPEN THE CART",food_quality,food_quality,food_quality,food_quality
+"the delivery partner is taking forever and the tracker is stuck, also the promo code field does not load and the screen goes blank",late_delivery,app_or_account,app_or_account,app_or_account
+"INCOMPLETE ORDER DELIVERED, THE PANEER TIKKA IS ABSENT",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"delivery time showed 30 minutes but it has already been much longer, very disappointed",late_delivery,late_delivery,late_delivery,late_delivery
+"double payment taken for a single order, also order delayed by almost an hour, need a quick solution",payment_failure,payment_failure,payment_failure,payment_failure
+waiting for my money back from a cancelled order,refund_status,refund_status,refund_status,refund_status
+The app crashes every time i open the cart!!!,app_or_account,app_or_account,app_or_account,app_or_account
+"kyc verification is stuck and I cannot continue, please help",app_or_account,app_or_account,app_or_account,app_or_account
+"the app keeps freezing on the payment page, also my order is very late",app_or_account,app_or_account,app_or_account,app_or_account
+"I want to change my registered mobile number, need a quick solution",app_or_account,app_or_account,app_or_account,app_or_account
+THE DELIVERY PARTNER IS TAKING FOREVER AND THE TRACKER IS STUCK,late_delivery,late_delivery,late_delivery,late_delivery
+"Incomplete order delivered, the cold coffee is absent, please help!!! @support #worstservice",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"REFUND STILL NOT CREDITED, PLEASE CHECK THE STATUS",refund_status,refund_status,refund_status,refund_status
+the cold coffee I paid for is missing in the delivery,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"I want to change my registered mobile number, thanks https://help.example.com/t/5020",app_or_account,app_or_account,app_or_account,app_or_account
+"I was promised a refund but nothing has come back to my account, very disappointed!!!",refund_status,refund_status,refund_status,refund_status
+the app keeps freezing on the payment page,app_or_account,app_or_account,app_or_account,app_or_account
+"where is my refund, it has been 9 days since the cancellation",refund_status,refund_status,refund_status,refund_status
+"Upi transaction stuck, the order shows unpaid but my bank charged me, kindly resolve!!!",payment_failure,payment_failure,payment_failure,payment_failure
+the masala dosa was burnt and inedible,food_quality,food_quality,food_quality,food_quality
+"the app keeps freezing on the payment page, also quality is bad https://help.example.com/t/5198",app_or_account,app_or_account,app_or_account,app_or_account
+"Upi transaction stuck, the order shows unpaid but my bank charged me!!!",payment_failure,payment_failure,payment_failure,payment_failure
+"waiting for my money back from a cancelled order, very disappointed",refund_status,refund_status,refund_status,refund_status
+"my order is very late, it was supposed to arrive 47 minutes ago, please help",late_delivery,late_delivery,late_delivery,late_delivery
+"kyc verification is stuck and I cannot continue, also the delivery partner is taking forever and the tracker is stuck",app_or_account,app_or_account,app_or_account,app_or_account
+"one item is missing from my bag, I ordered raita but it was not there",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"my order is very late, it was supposed to arrive 30 minutes ago, kindly resolve",late_delivery,late_delivery,late_delivery,late_delivery
+how many more days will the refund take to reflect,refund_status,refund_status,refund_status,refund_status
+"the food was cold and tasted stale when it arrived, thanks",food_quality,food_quality,food_quality,food_quality
+"card was charged and the app says payment pending, very disappointed",payment_failure,payment_failure,payment_failure,payment_failure
+"why is my dinner so delayed, the eta keeps increasing, need a quick solution order #ORD001991",late_delivery,late_delivery,late_delivery,late_delivery
+"Received a different order, half of the items are not mine, this is urgent!!! @support #worstservice",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"UPI TRANSACTION STUCK, THE ORDER SHOWS UNPAID BUT MY BANK CHARGED ME",payment_failure,payment_failure,payment_failure,payment_failure
+kyc verification is stuck and I cannot continue @support #worstservice,app_or_account,app_or_account,app_or_account,app_or_account
+"QUALITY IS BAD, VEGETABLES WERE ROTTEN IN THE CURRY, VERY DISAPPOINTED order #ORD001744 @support #worstservice",food_quality,food_quality,food_quality,food_quality
+"REFUND STILL NOT CREDITED, PLEASE CHECK THE STATUS, KINDLY RESOLVE",refund_status,refund_status,refund_status,refund_status
+double payment taken for a single order,payment_failure,payment_failure,payment_failure,payment_failure
+"unable to update my delivery address in the application, thanks order #ORD003193",app_or_account,app_or_account,app_or_account,app_or_account
+"one item is missing from my bag, I ordered veg biryani but it was not there order #ORD003438",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+the promo code field does not load and the screen goes blank,app_or_account,app_or_account,app_or_account,app_or_account
+"quality is bad, vegetables were rotten in the curry, need a quick solution",food_quality,food_quality,food_quality,food_quality
+they packed the wrong item and forgot the extra side,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"I have been waiting since 30 minutes beyond the promised time, thanks",late_delivery,late_delivery,late_delivery,late_delivery
+money got debited from my account but the order was not confirmed,payment_failure,payment_failure,payment_failure,payment_failure
+cancelled my order last week and the money has not returned,refund_status,refund_status,refund_status,refund_status
+"the masala dosa was spilled everywhere and the packing was leaking, also the item I paid for is missing in the delivery order #ORD001101",food_quality,food_quality,food_quality,food_quality
+"refund shows processed but I have not received it in my bank, also my order is very late",refund_status,refund_status,refund_status,refund_status
+"one item is missing from my bag, I ordered paneer tikka but it was not there, also the item was burnt and inedible",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"unable to update my delivery address in the application, very disappointed",app_or_account,app_or_account,app_or_account,app_or_account
+"refund still not credited, please check the status",refund_status,refund_status,refund_status,refund_status
+"one item is missing from my bag, I ordered fried rice but it was not there, also cannot log in, thanks",wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item,wrong_or_missing_item
+"kyc verification is stuck and I cannot continue, thanks",app_or_account,app_or_account,app_or_account,app_or_account
+"unable to update my delivery address in the application, also the wallet payment did not go through yet money is gone order #ORD001761",app_or_account,payment_failure,payment_failure,payment_failure
+"The cold coffee was burnt and inedible, kindly resolve!!!",food_quality,food_quality,food_quality,food_quality
+"card was charged and the app says payment pending, please help",payment_failure,payment_failure,payment_failure,payment_failure
+"The app crashes every time i open the cart, please help!!!",app_or_account,app_or_account,app_or_account,app_or_account
+"MONEY GOT DEBITED FROM MY ACCOUNT BUT THE ORDER WAS NOT CONFIRMED, THIS IS URGENT",payment_failure,payment_failure,payment_failure,payment_failure
+"please share the refund reference, amount not received, this is urgent @support #worstservice",refund_status,refund_status,refund_status,refund_status
+"please share the refund reference, amount not received, also my item was not in the package at all",refund_status,refund_status,refund_status,refund_status
+"where is my refund, it has been 7 days since the cancellation",refund_status,refund_status,refund_status,refund_status
