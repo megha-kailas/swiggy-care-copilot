@@ -236,3 +236,45 @@ The acceptance-test message is checked separately after training.
 - data/processed/ticket_macro_f1.csv
 - data/processed/ticket_misclassified_examples.csv
 - data/processed/ticket_test_predictions.csv
+
+
+## Misclassified Test Tickets
+
+The held-out test set contained 180 tickets.
+
+| Evaluation | Errors |
+|---|---:|
+| TF-IDF + Logistic Regression | 2 |
+| MiniLM + PyTorch MLP | 4 |
+| Distinct tickets misclassified by at least one model | 4 |
+| Assignment requirement | 5 |
+
+### Genuine misclassification examples
+
+**1. Refund status and application issue**
+- Actual: refund_status
+- TF-IDF: refund_status
+- MLP: app_or_account
+- Cause: Multiple complaints in one ticket.
+
+**2. Food quality and refund status**
+- Actual: food_quality
+- TF-IDF: food_quality
+- MLP: refund_status
+- Cause: Overlapping food-quality and refund-related language.
+
+**3. Delivery delay and application issue**
+- Actual: late_delivery
+- TF-IDF: app_or_account
+- MLP: app_or_account
+- Cause: Delivery delay and tracking/application problems appear together.
+
+**4. Address update and payment failure**
+- Actual: app_or_account
+- TF-IDF: payment_failure
+- MLP: payment_failure
+- Cause: Address-update and wallet-payment complaints appear together.
+
+### Evaluation limitation
+
+Four distinct genuine misclassified tickets were observed. The assignment asks for at least five distinct examples. The available held-out predictions do not provide a fifth distinct error. No additional example has been fabricated.

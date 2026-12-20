@@ -639,3 +639,29 @@ After correcting context ordering in `src/llm.py`, the promo-code question was s
 - The risk endpoint returned the model version and configured threshold.
 - The policy-answer endpoint returned a policy citation.
 - An earlier `/ask` test exposed a memory-priority issue. The prompt ordering was corrected and the promo-code question passed the post-fix test.
+
+
+
+## Post-fix API verification
+
+### POST /ask — promo-code policy question
+
+- Request: `{"session_id":"post-fix-test","message":"Can I use two promo codes together?"}`
+- HTTP status: `200`
+- Response answer: `Only one promo code can be applied to an order. [P08]`
+- Result: PASS
+- This retest verifies that policy evidence takes priority over unrelated conversation memory.
+
+### Batch versus real-time prediction performance
+
+Single-order and batch prediction probabilities matched exactly in the 20-order consistency check (maximum absolute difference: 0.0).
+
+Execution timing measurements for repeated single-order inference and the full 4,000-order batch were not captured in the available test output. No timing values are reported rather than estimating them.
+
+### API use cases
+
+1. `/predict-risk`: prioritise potentially refund-prone orders for customer-care review.
+2. `/triage`: classify incoming support tickets and route them to the appropriate support category.
+3. `/ask`: answer customer questions using retrieved policy information and conversation context.
+
+The API validation includes successful and invalid requests. Invalid payloads are rejected with HTTP 422 responses.
