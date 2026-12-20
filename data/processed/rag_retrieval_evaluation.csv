@@ -1,0 +1,13 @@
+question_id,question,expected_policy,section_top1,section_hit1,section_hit3,fixed_top1_chunk,fixed_top1_policies,fixed_hit1,fixed_hit3,keyword_top1,keyword_hit1,keyword_hit3
+Q01,"My food reached after an hour, do I get anything for wait?",P01,P04,False,True,FIXED_005,"P03, P04",False,True,P04,False,True
+Q02,How long until money is back in bank after cancelling?,P02,P02,True,True,FIXED_003,P02,True,True,P02,True,True
+Q03,Forgot to include raita,P03,P03,True,True,FIXED_004,"P02, P03",True,True,P01,False,True
+Q04,Biryani stone cold/soggy,P04,P04,True,True,FIXED_005,"P03, P04",True,True,P04,True,True
+Q05,Amount debited UPI but order didn't go through,P05,P05,True,True,FIXED_006,"P04, P05",True,True,P02,False,True
+Q06,Can I pay cash for 3000 rupee order?,P06,P06,True,True,FIXED_008,"P06, P07",True,True,P01,False,False
+Q07,"Changed mind after placing order, any charge?",P07,P07,True,True,FIXED_009,P07,True,True,P07,True,True
+Q08,Can I use two coupons together?,P08,P08,True,True,FIXED_010,"P07, P08",True,True,P01,False,False
+Q09,New SIM update registered number,P09,P09,True,True,FIXED_012,"P09, P10",True,True,P09,True,True
+Q10,App freezes opening cart,P10,P10,True,True,FIXED_012,"P09, P10",True,True,P10,True,True
+Q11,Gold members pay delivery fee on small orders?,P11,P11,True,True,FIXED_008,"P06, P07",False,True,P11,True,True
+Q12,"Nobody solved issue for 3 days, who talk to?",P12,P10,False,False,FIXED_013,"P10, P11",False,False,P02,False,False

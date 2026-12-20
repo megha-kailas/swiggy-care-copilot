@@ -1,0 +1,4 @@
+method,hit_at_1_count,hit_at_1_percent,hit_at_3_count,hit_at_3_percent
+section,10/12,83.33,11/12,91.67
+fixed,9/12,75.0,11/12,91.67
+keyword,6/12,50.0,9/12,75.0
