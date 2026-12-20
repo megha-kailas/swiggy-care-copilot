@@ -1,0 +1,3 @@
+Penalty,Solver,Total coefficients,Zero coefficients,Removed features
+L1,liblinear,40,6,"numeric__promised_eta_min, numeric__cuisine_category_North Indian, numeric__payment_mode_Wallet, categorical__distance_band_Short, categorical__segment_1, categorical__segment_2"
+L2,lbfgs,40,0,

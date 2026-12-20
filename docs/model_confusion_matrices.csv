@@ -1,0 +1,4 @@
+Model,TN,FP,FN,TP
+Logistic Regression,536,179,29,56
+Random Forest,705,10,65,20
+XGBoost,709,6,66,19

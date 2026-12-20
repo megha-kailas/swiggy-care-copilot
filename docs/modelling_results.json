@@ -1,0 +1,78 @@
+{
+  "baseline_accuracy": 0.89375,
+  "best_untuned_model": "Logistic Regression",
+  "champion": "Tuned XGBoost",
+  "champion_cv_average_precision": 0.4026131190564984,
+  "risk_threshold": 0.2,
+  "rf_oob_score": 0.899375,
+  "fairness_absolute_gaps": {
+    "Predicted risky share": 0.07031279692904109,
+    "Recall": 0.05223880597014924,
+    "Precision": 0.12857142857142856
+  },
+  "l1_zero_features": [
+    "numeric__promised_eta_min",
+    "numeric__cuisine_category_North Indian",
+    "numeric__payment_mode_Wallet",
+    "categorical__distance_band_Short",
+    "categorical__segment_1",
+    "categorical__segment_2"
+  ],
+  "rf_best_params": {
+    "classifier__max_depth": 14,
+    "classifier__n_estimators": 150
+  },
+  "rf_best_cv_average_precision": 0.38312413305150383,
+  "xgb_best_params": {
+    "classifier__n_estimators": 50,
+    "classifier__max_depth": 3,
+    "classifier__learning_rate": 0.05
+  },
+  "xgb_best_cv_average_precision": 0.4026131190564984,
+  "threshold_cost_table": [
+    {
+      "Threshold": 0.2,
+      "TN": 654,
+      "FP": 61,
+      "FN": 46,
+      "TP": 39,
+      "Precision": 0.39,
+      "Recall": 0.4588235294117647,
+      "F1": 0.42162162162162165,
+      "Cost INR": 6435
+    },
+    {
+      "Threshold": 0.3,
+      "TN": 695,
+      "FP": 20,
+      "FN": 59,
+      "TP": 26,
+      "Precision": 0.5652173913043478,
+      "Recall": 0.3058823529411765,
+      "F1": 0.3969465648854962,
+      "Cost INR": 7380
+    },
+    {
+      "Threshold": 0.4,
+      "TN": 712,
+      "FP": 3,
+      "FN": 65,
+      "TP": 20,
+      "Precision": 0.8695652173913043,
+      "Recall": 0.23529411764705882,
+      "F1": 0.37037037037037035,
+      "Cost INR": 7845
+    },
+    {
+      "Threshold": 0.5,
+      "TN": 714,
+      "FP": 1,
+      "FN": 66,
+      "TP": 19,
+      "Precision": 0.95,
+      "Recall": 0.2235294117647059,
+      "F1": 0.3619047619047619,
+      "Cost INR": 7935
+    }
+  ]
+}

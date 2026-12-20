@@ -1,0 +1,11 @@
+Feature,Importance
+delay_ratio,0.1310795584956771
+delay_min,0.11636899296619622
+actual_delivery_min,0.10150840761022288
+restaurant_rating,0.0624825306901189
+order_value_inr,0.05280308784135739
+value_per_item,0.052300470917226075
+customer_tenure_days,0.049676344753712375
+delivery_distance_km,0.04587072488308695
+avg_order_value_inr,0.04572077765925648
+promised_eta_min,0.04548673679515293

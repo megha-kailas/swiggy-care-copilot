@@ -1,0 +1,3 @@
+Model,Evaluated combinations,Best parameters,Best CV average precision
+Tuned Random Forest,9,"{'classifier__max_depth': 14, 'classifier__n_estimators': 150}",0.38312413305150383
+Tuned XGBoost,5,"{'classifier__n_estimators': 50, 'classifier__max_depth': 3, 'classifier__learning_rate': 0.05}",0.4026131190564984
